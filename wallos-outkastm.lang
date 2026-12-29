@@ -1,0 +1,181 @@
+[en-us]
+name = "Wallos"
+auth = "Henrique (ellite)"
+descript = "Open-source, self-hosted personal subscription tracker with multi-currency support, exchange rate conversion, renewal notifications, and spending statistics."
+release_note = "Bundles Wallos v6.2.1 from official Docker Hub image"
+important = "1. Runs as Docker container wallos-outkastm on port 3255 (PUID/PGID 1000:1000)<br/>2. Persistent database and logos are stored under the app's DockerAppData folder (/db and /images)<br/>3. Create your administrator account on first launch at http://NAS_IP:3255"
+
+[de-de]
+name = "Wallos"
+auth = "Henrique (ellite)"
+descript = "Quelloffener, selbstgehosteter Abonnement-Tracker mit Mehrwährungsunterstützung, Wechselkursumrechnung, Verlängerungsbenachrichtigungen und Ausgabenstatistiken."
+release_note = "Enthält Wallos v6.2.1 vom offiziellen Docker-Hub-Image"
+important = "1. Läuft als Docker-Container wallos-outkastm auf Port 3255 (PUID/PGID 1000:1000)<br/>2. Datenbank und Logos werden dauerhaft im DockerAppData-Ordner der App (/db und /images) gespeichert<br/>3. Erstellen Sie beim ersten Start Ihr Administratorkonto unter http://NAS_IP:3255"
+
+[es-es]
+name = "Wallos"
+auth = "Henrique (ellite)"
+descript = "Gestor personal de suscripciones de código abierto y autoalojado con soporte multidivisa, conversión de tipos de cambio, notificaciones de renovación y estadísticas de gastos."
+release_note = "Incluye Wallos v6.2.1 desde la imagen oficial de Docker Hub"
+important = "1. Se ejecuta como contenedor Docker wallos-outkastm en el puerto 3255 (PUID/PGID 1000:1000)<br/>2. La base de datos y los logotipos persistentes se guardan en la carpeta DockerAppData de la app (/db e /images)<br/>3. Cree su cuenta de administrador en el primer inicio en http://NAS_IP:3255"
+
+[fr-fr]
+name = "Wallos"
+auth = "Henrique (ellite)"
+descript = "Gestionnaire personnel d'abonnements open source et auto-hébergé avec prise en charge multidevise, conversion de taux de change, notifications de renouvellement et statistiques de dépenses."
+release_note = "Intègre Wallos v6.2.1 depuis l'image officielle Docker Hub"
+important = "1. S'exécute dans le conteneur Docker wallos-outkastm sur le port 3255 (PUID/PGID 1000:1000)<br/>2. La base de données et les logos persistants sont stockés dans le dossier DockerAppData de l'app (/db et /images)<br/>3. Créez votre compte administrateur au premier lancement sur http://NAS_IP:3255"
+
+[hu-hu]
+name = "Wallos"
+auth = "Henrique (ellite)"
+descript = "Nyílt forráskódú, önállóan üzemeltetett személyes előfizetés-követő többvalutás támogatással, árfolyam-átváltással, megújítási értesítésekkel és költési statisztikákkal."
+release_note = "A hivatalos Docker Hub képfájlból származó Wallos v6.2.1 verziót tartalmazza"
+important = "1. A wallos-outkastm Docker-konténerként fut a 3255-ös porton (PUID/PGID 1000:1000)<br/>2. Az adatbázis és a logók az alkalmazás DockerAppData mappájában (/db és /images) tárolódnak<br/>3. Első indításkor hozza létre adminisztrátori fiókját a http://NAS_IP:3255 címen"
+
+[it-it]
+name = "Wallos"
+auth = "Henrique (ellite)"
+descript = "Tracker personale di abbonamenti open source e self-hosted con supporto multivaluta, conversione dei tassi di cambio, notifiche di rinnovo e statistiche di spesa."
+release_note = "Include Wallos v6.2.1 dall'immagine ufficiale Docker Hub"
+important = "1. Viene eseguito come container Docker wallos-outkastm sulla porta 3255 (PUID/PGID 1000:1000)<br/>2. Database e loghi persistenti sono salvati nella cartella DockerAppData dell'app (/db e /images)<br/>3. Crea il tuo account amministratore al primo avvio su http://NAS_IP:3255"
+
+[ja-jp]
+name = "Wallos"
+auth = "Henrique (ellite)"
+descript = "多通貨対応、為替レート換算、更新通知、支出統計を備えたオープンソースのセルフホスト型個人サブスクリプション管理アプリです。"
+release_note = "公式Docker HubイメージのWallos v6.2.1を同梱"
+important = "1. Dockerコンテナ wallos-outkastm としてポート3255（PUID/PGID 1000:1000）で動作します<br/>2. 永続データベースとロゴはアプリのDockerAppDataフォルダー（/db および /images）に保存されます<br/>3. 初回起動時に http://NAS_IP:3255 で管理者アカウントを作成してください"
+
+[ko-kr]
+name = "Wallos"
+auth = "Henrique (ellite)"
+descript = "다중 통화 지원, 환율 변환, 갱신 알림 및 지출 통계를 제공하는 오픈 소스 셀프 호스팅 개인 구독 관리 도구입니다."
+release_note = "공식 Docker Hub 이미지의 Wallos v6.2.1 포함"
+important = "1. 포트 3255(PUID/PGID 1000:1000)에서 wallos-outkastm Docker 컨테이너로 실행됩니다<br/>2. 영구 데이터베이스와 로고는 앱의 DockerAppData 폴더(/db 및 /images)에 저장됩니다<br/>3. 첫 실행 시 http://NAS_IP:3255 에서 관리자 계정을 생성하세요"
+
+[pl-pl]
+name = "Wallos"
+auth = "Henrique (ellite)"
+descript = "Otwartoźródłowy, samodzielnie hostowany menedżer osobistych subskrypcji z obsługą wielu walut, przeliczaniem kursów, powiadomieniami o odnowieniach i statystykami wydatków."
+release_note = "Zawiera Wallos v6.2.1 z oficjalnego obrazu Docker Hub"
+important = "1. Działa jako kontener Docker wallos-outkastm na porcie 3255 (PUID/PGID 1000:1000)<br/>2. Baza danych i logo są przechowywane w folderze DockerAppData aplikacji (/db oraz /images)<br/>3. Przy pierwszym uruchomieniu utwórz konto administratora pod adresem http://NAS_IP:3255"
+
+[pt-pt]
+name = "Wallos"
+auth = "Henrique (ellite)"
+descript = "Gestor pessoal de subscrições de código aberto e auto-hospedado com suporte multimoeda, conversão de taxas de câmbio, notificações de renovação e estatísticas de despesas."
+release_note = "Inclui Wallos v6.2.1 a partir da imagem oficial do Docker Hub"
+important = "1. Executa como contentor Docker wallos-outkastm na porta 3255 (PUID/PGID 1000:1000)<br/>2. A base de dados e os logótipos persistentes são guardados na pasta DockerAppData da app (/db e /images)<br/>3. Crie a sua conta de administrador no primeiro arranque em http://NAS_IP:3255"
+
+[ru-ru]
+name = "Wallos"
+auth = "Henrique (ellite)"
+descript = "Открытый самостоятельно размещаемый трекер личных подписок с поддержкой нескольких валют, конвертацией курсов, уведомлениями о продлении и статистикой расходов."
+release_note = "Включает Wallos v6.2.1 из официального образа Docker Hub"
+important = "1. Работает как Docker-контейнер wallos-outkastm на порту 3255 (PUID/PGID 1000:1000)<br/>2. База данных и логотипы хранятся в папке DockerAppData приложения (/db и /images)<br/>3. При первом запуске создайте учётную запись администратора по адресу http://NAS_IP:3255"
+
+[tr-tr]
+name = "Wallos"
+auth = "Henrique (ellite)"
+descript = "Çoklu para birimi desteği, döviz kuru dönüştürme, yenileme bildirimleri ve harcama istatistikleri sunan açık kaynaklı, kendi sunucunuzda barındırılan kişisel abonelik takip uygulaması."
+release_note = "Resmi Docker Hub imajından Wallos v6.2.1 sürümünü içerir"
+important = "1. 3255 numaralı bağlantı noktasında wallos-outkastm Docker kapsayıcısı olarak çalışır (PUID/PGID 1000:1000)<br/>2. Kalıcı veritabanı ve logolar uygulamanın DockerAppData klasöründe (/db ve /images) saklanır<br/>3. İlk açılışta http://NAS_IP:3255 adresinden yönetici hesabınızı oluşturun"
+
+[zh-cn]
+name = "Wallos"
+auth = "Henrique (ellite)"
+descript = "开源自托管个人订阅管理工具，支持多币种、汇率自动换算、续费提醒通知及消费统计分析。"
+release_note = "打包自官方 Docker Hub 镜像 Wallos v6.2.1"
+important = "1. 作为 Docker 容器 wallos-outkastm 运行在 3255 端口（PUID/PGID 1000:1000）<br/>2. 持久化数据库与图标保存在应用的 DockerAppData 目录中（/db 与 /images）<br/>3. 首次启动请访问 http://NAS_IP:3255 注册创建管理员账号"
+
+[zh-hk]
+name = "Wallos"
+auth = "Henrique (ellite)"
+descript = "開源自託管個人訂閱管理工具，支援多幣種、匯率自動換算、續費提醒通知及支出統計分析。"
+release_note = "封裝自官方 Docker Hub 映像 Wallos v6.2.1"
+important = "1. 作為 Docker 容器 wallos-outkastm 運行於 3255 埠（PUID/PGID 1000:1000）<br/>2. 持久化資料庫與圖示儲存在應用程式的 DockerAppData 資料夾中（/db 及 /images）<br/>3. 首次啟動請前往 http://NAS_IP:3255 註冊建立管理員帳戶"
+
+[cs-cz]
+name = "Wallos"
+auth = "Henrique (ellite)"
+descript = "Otevřený samoobslužně hostovaný nástroj pro sledování osobních předplatných s podporou více měn, převodem směnných kurzů, upozorněními na obnovení a statistikami výdajů."
+release_note = "Obsahuje Wallos v6.2.1 z oficiálního obrazu Docker Hub"
+important = "1. Běží jako Docker kontejner wallos-outkastm na portu 3255 (PUID/PGID 1000:1000)<br/>2. Trvalá databáze a loga jsou uložena ve složce DockerAppData aplikace (/db a /images)<br/>3. Při prvním spuštění vytvořte účet správce na adrese http://NAS_IP:3255"
+
+[da-dk]
+name = "Wallos"
+auth = "Henrique (ellite)"
+descript = "Open source, selvhostet personlig abonnementssporer med flervalutaunderstøttelse, valutakursomregning, fornyelsesnotifikationer og forbrugsstatistik."
+release_note = "Indeholder Wallos v6.2.1 fra det officielle Docker Hub-image"
+important = "1. Kører som Docker-containeren wallos-outkastm på port 3255 (PUID/PGID 1000:1000)<br/>2. Vedvarende database og logoer gemmes i appens DockerAppData-mappe (/db og /images)<br/>3. Opret din administratorkonto ved første opstart på http://NAS_IP:3255"
+
+[nl-nl]
+name = "Wallos"
+auth = "Henrique (ellite)"
+descript = "Open-source, zelfgehoste persoonlijke abonnemententracker met ondersteuning voor meerdere valuta's, wisselkoersomrekening, verlengingsmeldingen en uitgavenstatistieken."
+release_note = "Bevat Wallos v6.2.1 van de officiële Docker Hub-image"
+important = "1. Draait als Docker-container wallos-outkastm op poort 3255 (PUID/PGID 1000:1000)<br/>2. Persistente database en logo's worden opgeslagen in de DockerAppData-map van de app (/db en /images)<br/>3. Maak bij de eerste keer starten uw beheerdersaccount aan op http://NAS_IP:3255"
+
+[nb-no]
+name = "Wallos"
+auth = "Henrique (ellite)"
+descript = "Åpen kildekode, selvhostet personlig abonnementssporer med støtte for flere valutaer, valutakursomregning, fornyelsesvarsler og utgiftsstatistikk."
+release_note = "Inkluderer Wallos v6.2.1 fra offisielt Docker Hub-image"
+important = "1. Kjører som Docker-beholderen wallos-outkastm på port 3255 (PUID/PGID 1000:1000)<br/>2. Vedvarende database og logoer lagres i appens DockerAppData-mappe (/db og /images)<br/>3. Opprett administratorkontoen din ved første oppstart på http://NAS_IP:3255"
+
+[sv-se]
+name = "Wallos"
+auth = "Henrique (ellite)"
+descript = "Öppen källkod, självhostad personlig prenumerationshanterare med stöd för flera valutor, valutaväxling, förnyelseaviseringar och utgiftsstatistik."
+release_note = "Innehåller Wallos v6.2.1 från den officiella Docker Hub-avbildningen"
+important = "1. Körs som Docker-containern wallos-outkastm på port 3255 (PUID/PGID 1000:1000)<br/>2. Beständig databas och logotyper lagras i appens DockerAppData-mapp (/db och /images)<br/>3. Skapa ditt administratörskonto vid första starten på http://NAS_IP:3255"
+
+[el-gr]
+name = "Wallos"
+auth = "Henrique (ellite)"
+descript = "Ανοιχτού κώδικα, αυτοφιλοξενούμενη εφαρμογή παρακολούθησης προσωπικών συνδρομών με υποστήριξη πολλαπλών νομισμάτων, μετατροπή συναλλάγματος, ειδοποιήσεις ανανέωσης και στατιστικά εξόδων."
+release_note = "Περιλαμβάνει το Wallos v6.2.1 από την επίσημη εικόνα του Docker Hub"
+important = "1. Εκτελείται ως κοντέινερ Docker wallos-outkastm στη θύρα 3255 (PUID/PGID 1000:1000)<br/>2. Η μόνιμη βάση δεδομένων και τα λογότυπα αποθηκεύονται στον φάκελο DockerAppData της εφαρμογής (/db και /images)<br/>3. Δημιουργήστε τον λογαριασμό διαχειριστή στην πρώτη εκκίνηση στη διεύθυνση http://NAS_IP:3255"
+
+[ro-ro]
+name = "Wallos"
+auth = "Henrique (ellite)"
+descript = "Aplicație open-source, auto-găzduită pentru urmărirea abonamentelor personale, cu suport multivalută, conversie valutară, notificări de reînnoire și statistici de cheltuieli."
+release_note = "Include Wallos v6.2.1 din imaginea oficială Docker Hub"
+important = "1. Rulează ca container Docker wallos-outkastm pe portul 3255 (PUID/PGID 1000:1000)<br/>2. Baza de date persistentă și siglele sunt stocate în folderul DockerAppData al aplicației (/db și /images)<br/>3. Creați contul de administrator la prima pornire la adresa http://NAS_IP:3255"
+
+[th-th]
+name = "Wallos"
+auth = "Henrique (ellite)"
+descript = "เครื่องมือติดตามการสมัครสมาชิกส่วนบุคคลแบบโอเพนซอร์สและโฮสต์เอง รองรับหลายสกุลเงิน การแปลงอัตราแลกเปลี่ยน การแจ้งเตือนต่ออายุ และสถิติค่าใช้จ่าย"
+release_note = "รวม Wallos v6.2.1 จากอิมเมจ Docker Hub อย่างเป็นทางการ"
+important = "1. ทำงานเป็นคอนเทนเนอร์ Docker wallos-outkastm บนพอร์ต 3255 (PUID/PGID 1000:1000)<br/>2. ฐานข้อมูลถาวรและโลโก้ถูกจัดเก็บในโฟลเดอร์ DockerAppData ของแอป (/db และ /images)<br/>3. สร้างบัญชีผู้ดูแลระบบเมื่อเปิดใช้งานครั้งแรกที่ http://NAS_IP:3255"
+
+[vi-vn]
+name = "Wallos"
+auth = "Henrique (ellite)"
+descript = "Trình theo dõi gói đăng ký cá nhân mã nguồn mở, tự lưu trữ với hỗ trợ đa tiền tệ, quy đổi tỷ giá, thông báo gia hạn và thống kê chi tiêu."
+release_note = "Đóng gói Wallos v6.2.1 từ image Docker Hub chính thức"
+important = "1. Chạy dưới dạng container Docker wallos-outkastm trên cổng 3255 (PUID/PGID 1000:1000)<br/>2. Cơ sở dữ liệu và logo bền vững được lưu trong thư mục DockerAppData của ứng dụng (/db và /images)<br/>3. Tạo tài khoản quản trị viên trong lần khởi chạy đầu tiên tại http://NAS_IP:3255"
+
+[id-id]
+name = "Wallos"
+auth = "Henrique (ellite)"
+descript = "Pelacak langganan pribadi sumber terbuka yang di-host sendiri dengan dukungan multimata uang, konversi nilai tukar, notifikasi perpanjangan, dan statistik pengeluaran."
+release_note = "Menyertakan Wallos v6.2.1 dari image resmi Docker Hub"
+important = "1. Berjalan sebagai kontainer Docker wallos-outkastm pada port 3255 (PUID/PGID 1000:1000)<br/>2. Basis data persisten dan logo disimpan di folder DockerAppData aplikasi (/db dan /images)<br/>3. Buat akun administrator Anda saat pertama kali dijalankan di http://NAS_IP:3255"
+
+[ar-sa]
+name = "Wallos"
+auth = "Henrique (ellite)"
+descript = "متتبع اشتراكات شخصي مفتوح المصدر ومستضاف ذاتياً مع دعم العملات المتعددة وتحويل أسعار الصرف وإشعارات التجديد وإحصاءات الإنفاق."
+release_note = "يتضمن Wallos v6.2.1 من صورة Docker Hub الرسمية"
+important = "1. يعمل كحاوية Docker باسم wallos-outkastm على المنفذ 3255 (PUID/PGID 1000:1000)<br/>2. يتم حفظ قاعدة البيانات الدائمة والشعارات في مجلد DockerAppData الخاص بالتطبيق (/db و /images)<br/>3. أنشئ حساب المسؤول عند التشغيل الأول عبر http://NAS_IP:3255"
+
+[he-il]
+name = "Wallos"
+auth = "Henrique (ellite)"
+descript = "כלי קוד פתוח באירוח עצמי למעקב אחר מנויים אישיים עם תמיכה במספר מטבעות, המרת שערי חליפין, התראות חידוש וסטטיסטיקות הוצאות."
+release_note = "כולל את Wallos v6.2.1 מתמונת ה-Docker Hub הרשמית"
+important = "1. פועל כמכולת Docker בשם wallos-outkastm בפורט 3255 (PUID/PGID 1000:1000)<br/>2. מסד הנתונים והסמלים הקבועים נשמרים בתיקיית DockerAppData של האפליקציה (/db ו-/images)<br/>3. צור את חשבון המנהל בהפעלה הראשונה בכתובת http://NAS_IP:3255"
